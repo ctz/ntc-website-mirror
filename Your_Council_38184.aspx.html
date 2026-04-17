@@ -1,0 +1,366 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+
+   <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+   <script src="_VirDir/BootStrap3-3-5/js/bootstrap.min.js"></script>
+    
+
+    
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap Core CSS -->
+    <link href="_virDir/BootStrap3-3-5/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="_VirDir/BootStrap3-3-5/css/bootstrap-submenu.min.css" rel="stylesheet" />
+    <link rel ='stylesheet' type='text/css' href='_virDir/Templates/Bootstrap/Less/Main.less.css.gz' />
+    <link rel ='stylesheet' type='text/css' href='_virDir/Templates/Bootstrap/Less/Caroussel.less.css.gz' />
+
+    <link rel="stylesheet" href="https://anijs.github.io/lib/anicollection/anicollection.css">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" media="all">
+
+
+
+<!-- Meta Data  ================================================== -->
+<title>Your Council - Northstowe Town Council</title><meta property='og:title' content='Your Council - Northstowe Town Council'/>
+
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EMD0813551"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EMD0813551');
+</script>
+
+
+
+<link href='http://www.northstowetowncouncil.gov.uk/Sites/2814/_Layout/_favicon.png' rel='shortcut icon' />
+
+
+
+<link rel ='stylesheet' type='text/css' href='Sites/2814/_Layout/Layout.less.css.gz' /><link rel ='stylesheet' type='text/css' href='_virDir/Templates/Bootstrap/Less/NoReadMore.less.css.gz' />
+
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_GB/sdk.js#xfbml=1&version=v2.8&appId=1604427599845288";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+    <script type="text/javascript">
+        function ConfirmOnDelete()
+        {
+          if (confirm("Are you sure?")==true)
+            return true;
+          else
+            return false;
+        }
+    </script>
+
+
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" />
+
+<script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js" data-cfasync="false"></script>
+<script>
+window.cookieconsent.initialise({
+  "palette": {
+    "popup": {
+      "background": "#efefef",
+      "text": "#404040"
+    },
+    "button": {
+      "background": "#8ec760",
+      "text": "#00182e"
+    }
+  },
+"type": "opt-out",
+  "content": {
+    "message": "This website uses cookies to ensure that you get the best experience on our website. By using our website you consent to all cookies in accordance with our cookie policy.",
+    "dismiss": "I accept",
+    "allow": "Allow Cookies",
+    "link": "Cookie Policy",
+    "href": "/_VirDir/CoreContents/cookies.aspx"
+  }
+});
+</script>
+
+
+
+    
+
+
+
+      <style>
+     #overlay {
+  position: fixed; /* Sit on top of the page content */
+  width: 100%; /* Full width (cover the whole page) */
+  height: 100%; /* Full height (cover the whole page) */
+  top: 0; 
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.9); /* Black background with opacity */
+  z-index: 100; /* Specify a stack order in case you're using a different order for other elements */
+  cursor: pointer; /* Add a pointer on hover */
+}
+
+          .OBHeading {
+              color: white;
+              font-size: 24pt;
+              text-align: center;
+          }
+
+          .OBText {
+                            color: white;
+              font-size: 20pt;
+              padding-bottom: 20px;
+              padding-top: 20px;
+ text-align: center;
+          }
+
+          .OBText1 {
+                            color: white;
+              font-size: 16pt;
+              padding-bottom: 20px;
+ text-align: center;
+          }
+
+    </style>
+
+
+    <script>
+$(document).on('click',"#overlay", function(e) {       
+          $('#overlay').fadeOut();                
+    });
+
+</script>
+</head>
+<body id="page-top">
+    <form name="aspnetForm" method="post" action="Your_Council_38184.aspx.html" id="aspnetForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTM4NTc2MDM0Mw9kFgJmD2QWBAICD2QWCAIBDxYCHgRUZXh0BYEBPHRpdGxlPllvdXIgQ291bmNpbCAtIE5vcnRoc3Rvd2UgVG93biBDb3VuY2lsPC90aXRsZT48bWV0YSBwcm9wZXJ0eT0nb2c6dGl0bGUnIGNvbnRlbnQ9J1lvdXIgQ291bmNpbCAtIE5vcnRoc3Rvd2UgVG93biBDb3VuY2lsJy8+ZAIFDxYCHwAFwQINCjwhLS0gR2xvYmFsIHNpdGUgdGFnIChndGFnLmpzKSAtIEdvb2dsZSBBbmFseXRpY3MgLS0+DQo8c2NyaXB0IGFzeW5jIHNyYz0iaHR0cHM6Ly93d3cuZ29vZ2xldGFnbWFuYWdlci5jb20vZ3RhZy9qcz9pZD1HLUVNRDA4MTM1NTEiPjwvc2NyaXB0Pg0KPHNjcmlwdD4NCiAgd2luZG93LmRhdGFMYXllciA9IHdpbmRvdy5kYXRhTGF5ZXIgfHwgW107DQogIGZ1bmN0aW9uIGd0YWcoKXtkYXRhTGF5ZXIucHVzaChhcmd1bWVudHMpO30NCiAgZ3RhZygnanMnLCBuZXcgRGF0ZSgpKTsNCg0KICBndGFnKCdjb25maWcnLCAnRy1FTUQwODEzNTUxJyk7DQo8L3NjcmlwdD5kAgkPFgIfAAVEPGxpbmsgaHJlZj0nL1NpdGVzLzI4MTQvX0xheW91dC9fZmF2aWNvbi5wbmcnIHJlbD0nc2hvcnRjdXQgaWNvbicgLz5kAg0PFgIfAAW0ATxsaW5rIHJlbCA9J3N0eWxlc2hlZXQnIHR5cGU9J3RleHQvY3NzJyBocmVmPScvU2l0ZXMvMjgxNC9fTGF5b3V0L0xheW91dC5sZXNzJyAvPjxsaW5rIHJlbCA9J3N0eWxlc2hlZXQnIHR5cGU9J3RleHQvY3NzJyBocmVmPScvX3ZpckRpci9UZW1wbGF0ZXMvQm9vdHN0cmFwL0xlc3MvTm9SZWFkTW9yZS5sZXNzJyAvPmQCBg9kFgoCAw9kFgRmDxYCHwAFLDxkaXYgY2xhc3M9J25vLXRvcC1tYXJnaW4gc2l0ZS1oZWFkZXInPjxkaXY+ZAICD2QWAmYPZBYCZg8WAh8ABbMBPGEgaHJlZj0nL2RlZmF1bHQuYXNweCc+PGltZyBzcmM9Ii9TaXRlcy8yODE0L19MYXlvdXQvSGVhZGVyLmpwZyIgYWx0PSJIZWFkZXIgSW1hZ2UgZm9yIE5vcnRoc3Rvd2UgVG93biBDb3VuY2lsIiBjbGFzcz0iaGVhZGVySW1hZ2UgaXNOb3RDdXN0b20gY2VudGVyLWJsb2NrIGltZy1yZXNwb25zaXZlIiAvPjwvYT5kAgUPZBYCZg8WAh8ABesUPGxpPjxhIGhyZWY9Jy9kZWZhdWx0LmFzcHgnPkhvbWU8L2E+PC9saT48bGkgY2xhc3M9J2Ryb3Bkb3duJz48YSBocmVmPScvWW91cl9Db3VuY2lsXzM4MTg0LmFzcHgnIGNsYXNzPSdkcm9wZG93bi10b2dnbGUnIGRhdGEtdG9nZ2xlPSdkcm9wZG93bicgPllvdXIgQ291bmNpbDxzcGFuIENsYXNzPSdjYXJldCc+PC9zcGFuPjwvYT48dWwgY2xhc3M9J2Ryb3Bkb3duLW1lbnUnID48bGk+PGEgaHJlZj0nL1lvdXJfQ291bmNpbF8zODE4NC5hc3B4Jz5Zb3VyIENvdW5jaWw8L2E+PC9saT48bGk+PGEgaHJlZj0nL0NvdW5jaWxfUGxlZGdlc180OTkxMi5hc3B4Jz5Db3VuY2lsIFBsZWRnZXM8L2E+PC9saT48bGk+PGEgaHJlZj0nL1lvdXJfQ291bmNpbGxvcnNfMzgxODUuYXNweCc+WW91ciBDb3VuY2lsbG9yczwvYT48L2xpPjxsaSBjbGFzcz0nZHJvcGRvd24tc3VibWVudSc+PGEgaHJlZj0nL01lZXRpbmdzX0FnZW5kYXNfX2FuZF9fTWludXRlc18zODE4Ni5hc3B4JyBjbGFzcz0nZHJvcGRvd24tdG9nZ2xlIG5hdlN1YlRpdGxlJz5NZWV0aW5ncywgQWdlbmRhcyAmIE1pbnV0ZXM8c3BhbiBDbGFzcz0nJz48L3NwYW4+PC9hPjx1bCBjbGFzcz0nZHJvcGRvd24tbWVudScgPjxsaT48YSBocmVmPScvTWVldGluZ3NfQWdlbmRhc19fYW5kX19NaW51dGVzXzM4MTg2LmFzcHgnPk1lZXRpbmdzLCBBZ2VuZGFzICYgTWludXRlczwvYT48L2xpPjxsaSBjbGFzcz0nZHJvcGRvd24tc3VibWVudSc+PGEgaHJlZj0nL0NvbW1pdHRlZXNfNDAzNzguYXNweCcgY2xhc3M9J2Ryb3Bkb3duLXRvZ2dsZSBuYXZTdWJUaXRsZSc+Q29tbWl0dGVlczxzcGFuIENsYXNzPScnPjwvc3Bhbj48L2E+PHVsIGNsYXNzPSdkcm9wZG93bi1tZW51JyA+PGxpPjxhIGhyZWY9Jy9Db21taXR0ZWVzXzQwMzc4LmFzcHgnPkNvbW1pdHRlZXM8L2E+PC9saT48bGk+PGEgaHJlZj0nL0ZpbmFuY2VfR292ZXJuYW5jZV9fYW5kX19QbGFubmluZ19Db21taXR0ZWVfNDk3MzYuYXNweCc+RmluYW5jZSwgR292ZXJuYW5jZSAmIFBsYW5uaW5nIENvbW1pdHRlZTwvYT48L2xpPjxsaT48YSBocmVmPScvUGVyc29ubmVsX0NvbW1pdHRlZV80MDM4MS5hc3B4Jz5QZXJzb25uZWwgQ29tbWl0dGVlPC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QbGFubmluZ19Db21taXR0ZWVfW0FyY2hpdmVdXzQwMzc5LmFzcHgnPlBsYW5uaW5nIENvbW1pdHRlZSBbQXJjaGl2ZV08L2E+PC9saT48bGk+PGEgaHJlZj0nL0V2ZW50c19fYW5kX19NYXJrZXRzX0NvbW1pdHRlZV9bQXJjaGl2ZV1fNDAzODIuYXNweCc+RXZlbnRzICYgTWFya2V0cyBDb21taXR0ZWUgW0FyY2hpdmVdPC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9GaW5hbmNlX19hbmRfX0dvdmVybmFuY2VfQ29tbWl0dGVlX1tBcmNoaXZlXV80MDM4MC5hc3B4Jz5GaW5hbmNlICYgR292ZXJuYW5jZSBDb21taXR0ZWUgW0FyY2hpdmVdPC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9Bc3NldHNfYW5kX0Fzc2V0X1RyYW5zZmVyX0NvbW1pdHRlZV9bQXJjaGl2ZV1fNDAzODMuYXNweCc+QXNzZXRzIGFuZCBBc3NldCBUcmFuc2ZlciBDb21taXR0ZWUgW0FyY2hpdmVdPC9hPjwvbGk+PC91bD48L2xpPjwvdWw+PC9saT48bGk+PGEgaHJlZj0nL1BvbGljaWVzX0RvY3VtZW50c19hbmRfR3JhbnRfU2NoZW1lXzM4MTg4LmFzcHgnPlBvbGljaWVzLCBEb2N1bWVudHMgYW5kIEdyYW50IFNjaGVtZTwvYT48L2xpPjxsaT48YSBocmVmPScvQWNjb3VudHNfMzg0MjYuYXNweCc+QWNjb3VudHM8L2E+PC9saT48L3VsPjwvbGk+PGxpIGNsYXNzPSdkcm9wZG93bic+PGEgaHJlZj0nL0NvbW11bml0eV9JbmZvXzM4MTgyLmFzcHgnIGNsYXNzPSdkcm9wZG93bi10b2dnbGUnIGRhdGEtdG9nZ2xlPSdkcm9wZG93bicgPkNvbW11bml0eSBJbmZvPHNwYW4gQ2xhc3M9J2NhcmV0Jz48L3NwYW4+PC9hPjx1bCBjbGFzcz0nZHJvcGRvd24tbWVudScgPjxsaT48YSBocmVmPScvQ29tbXVuaXR5X0luZm9fMzgxODIuYXNweCc+Q29tbXVuaXR5IEluZm88L2E+PC9saT48bGk+PGEgaHJlZj0nL1VzZWZ1bF9MaW5rc180MzAyNS5hc3B4Jz5Vc2VmdWwgTGlua3M8L2E+PC9saT48bGk+PGEgaHJlZj0nL0ZBUXNfNDg3OTUuYXNweCc+RkFRczwvYT48L2xpPjxsaT48YSBocmVmPScvQ29tbXVuaXR5X0dyYW50X1NjaGVtZV80OTE3MS5hc3B4Jz5Db21tdW5pdHkgR3JhbnQgU2NoZW1lPC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9Ob3J0aHN0b3dlX0NvbW11bml0eV9Gb3J1bV8zODcyMi5hc3B4Jz5Ob3J0aHN0b3dlIENvbW11bml0eSBGb3J1bTwvYT48L2xpPjxsaT48YSBocmVmPScvU291dGhfQ2FtYnJpZGdlc2hpcmVfQ2hpbGRfYW5kX0ZhbWlseV9DZW50cmVzXzM4NzcyLmFzcHgnPlNvdXRoIENhbWJyaWRnZXNoaXJlIENoaWxkIGFuZCBGYW1pbHkgQ2VudHJlczwvYT48L2xpPjwvdWw+PC9saT48bGk+PGEgaHJlZj0nL05ld3NfMzgxODMuYXNweCc+TmV3czwvYT48L2xpPjxsaT48YSBocmVmPScvUmVwb3J0X2l0XzQyOTcwLmFzcHgnPlJlcG9ydCBpdDwvYT48L2xpPjxsaT48YSBocmVmPScvQ29udGFjdF9Vc18zODE4MC5hc3B4Jz5Db250YWN0IFVzPC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9WYWNhbmNpZXNfNDg1ODcuYXNweCc+VmFjYW5jaWVzPC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9Vbml0eV9DZW50cmVfNTIyNTQuYXNweCc+VW5pdHkgQ2VudHJlPC9hPjwvbGk+ZAIHD2QWAmYPZBYEAgEPDxYKHgtOYXZpZ2F0ZVVybAUgaHR0cHM6Ly90d2l0dGVyLmNvbS9Ob3J0aHN0b3dlVEMeCEltYWdlVXJsBR8vU2l0ZXMvMjgxNC9fTGF5b3V0L3R3aXR0ZXIucG5nHgZUYXJnZXQFBl9ibGFuax8ABQdUd2l0dGVyHgdWaXNpYmxlZ2RkAgMPDxYKHwEFLmh0dHBzOi8vd3d3LmZhY2Vib29rLmNvbS9Ob3J0aHN0b3dlVG93bkNvdW5jaWwfAgUgL1NpdGVzLzI4MTQvX0xheW91dC9GYWNlYm9vay5wbmcfAwUGX2JsYW5rHwAFCEZhY2Vib29rHwRnZGQCCw9kFgICAQ9kFgJmD2QWAmYPZBYEZg9kFgJmD2QWEmYPZBYCZg8WAh8ABVs8ZGl2IGNsYXNzPSdyb3cnPjxkaXYgY2xhc3M9J2NvbXBvVGl0bGUgY29tcG8tdGl0bGUnPjxoMj5Zb3VyIFRvd24gQ291bmNpbDwvaDI+PC9kaXY+PC9kaXY+ZAIDDxYCHwAFKTxkaXYgY2xhc3M9J3J0ZVRleHQgY29sLXNtLTQgY3BfY3A4XzRfOCc+ZAIEDxYCHwAFzgI8aDU+SW4gdGhpcyBzZWN0aW9uPC9oNT4NCjxoNj48YSBocmVmPSIvWW91cl9Db3VuY2lsbG9yc18zODE4NS5hc3B4Ij5Zb3VyIENvdW5jaWxsb3JzPC9hPjwvaDY+DQo8aDY+PGEgaHJlZj0iL01lZXRpbmdzX0FnZW5kYXNfX2FuZF9fTWludXRlc18zODE4Ni5hc3B4Ij5NZWV0aW5ncywgQWdlbmRhcyAmYW1wOyBNaW51dGVzPC9hPjwvaDY+DQo8aDY+PGEgaHJlZj0iL0FjY291bnRzXzM4NDI2LmFzcHgiPkZpbmFuY2UgJmFtcDsgQWNjb3VudHM8L2E+PC9oNj4NCjxoNj48YSBocmVmPSIvRG9jdW1lbnRzXzM4MTg4LmFzcHgiPkRvY3VtZW50cyBhbmQgR3JhbnQgc2NoZW1lPC9hPjwvaDY+ZAIFD2QWAgIBDxYEDxYMHgdVUkxUeXBlCylhQ3V0ZUVkaXRvci5VUkxUeXBlLCBDdXRlRWRpdG9yLCBWZXJzaW9uPTYuNy4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Mzg1OGFhNjgwMmIxMjIzYQEeJE1haW50YWluQXNwZWN0UmF0aW9XaGVuRHJhZ2dpbmdJbWFnZWceFEVkaXRvcld5c2l3eWdNb2RlQ3NzBRwvU2l0ZXMvMjgxNC9fTGF5b3V0L1JURS5sZXNzHgxCcmVha0VsZW1lbnQLKWZDdXRlRWRpdG9yLkJyZWFrRWxlbWVudCwgQ3V0ZUVkaXRvciwgVmVyc2lvbj02LjcuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPTM4NThhYTY4MDJiMTIyM2ECHhpFbmFibGVBbnRpU3BhbUVtYWlsRW5jb2RlcmceEkVtcHR5QWx0ZXJuYXRlVGV4dAspbEN1dGVFZGl0b3IuRW1wdHlBbHRlcm5hdGVUZXh0LCBDdXRlRWRpdG9yLCBWZXJzaW9uPTYuNy4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Mzg1OGFhNjgwMmIxMjIzYQFkZGQFzgI8aDU+SW4gdGhpcyBzZWN0aW9uPC9oNT4NCjxoNj48YSBocmVmPSIvWW91cl9Db3VuY2lsbG9yc18zODE4NS5hc3B4Ij5Zb3VyIENvdW5jaWxsb3JzPC9hPjwvaDY+DQo8aDY+PGEgaHJlZj0iL01lZXRpbmdzX0FnZW5kYXNfX2FuZF9fTWludXRlc18zODE4Ni5hc3B4Ij5NZWV0aW5ncywgQWdlbmRhcyAmYW1wOyBNaW51dGVzPC9hPjwvaDY+DQo8aDY+PGEgaHJlZj0iL0FjY291bnRzXzM4NDI2LmFzcHgiPkZpbmFuY2UgJmFtcDsgQWNjb3VudHM8L2E+PC9oNj4NCjxoNj48YSBocmVmPSIvRG9jdW1lbnRzXzM4MTg4LmFzcHgiPkRvY3VtZW50cyBhbmQgR3JhbnQgc2NoZW1lPC9hPjwvaDY+ZAIGDxYCHwAFKTxkaXYgY2xhc3M9J3J0ZVRleHQgY29sLXNtLTggY3BfY3A4XzRfNCc+ZAIHDxYCHwAF8TY8cD5TaG9ydGx5IGFmdGVyIHRoZSBmb3JtYXRpb24gb2YgdGhlIHBhcmlzaCwgPHN0cm9uZz48YSBocmVmPSJodHRwczovL3d3dy5ub3J0aHN0b3dldG93bmNvdW5jaWwuZ292LnVrL1lvdXJfQ291bmNpbGxvcnNfMzgxODUuYXNweCI+MTUgbWVtYmVyczwvYT48L3N0cm9uZz4gd2VyZSBlbGVjdGVkIHRvIE5vcnRoc3Rvd2UgVG93biBDb3VuY2lsIG9uIHRoZSA2dGggTWF5IDIwMjEuIEVsZWN0aW9ucyB0b29rIHBsYWNlIGFnYWluIGluIE1heSAyMDIyLCBicmluZ2luZyB0aGlzIGluIGxpbmUgd2l0aCB0aGUgNCB5ZWFyIGVsZWN0aW9uIGN5Y2xlIGFjcm9zcyB0aGUgcmVzdCBvZiBTb3V0aCBDYW1icmlkZ2VzaGlyZS48L3A+PHA+WW91IGNhbiBmaW5kIG91dCB3aG8geW91ciBUb3duIENvdW5jaWxsb3JzIGFyZSBvbiB0aGUgIjxhIGhyZWY9Imh0dHBzOi8vd3d3Lm5vcnRoc3Rvd2V0b3duY291bmNpbC5nb3YudWsvWW91cl9Db3VuY2lsbG9yc18zODE4NS5hc3B4Ij5Zb3VyIENvdW5jaWxsb3I8L2E+cyIgc2VjdGlvbiBvZiB0aGlzIHdlYnNpdGUuPC9wPjxwPiZuYnNwOzwvcD48cD5UbyBmaW5kIG91dCBtb3JlIGhvdyB0aGUgVG93biBDb3VuY2lsIGZ1bmN0aW9ucywgcGxlYXNlIHZpc2l0IG91ciA8YSBocmVmPSJodHRwczovL3d3dy5ub3J0aHN0b3dldG93bmNvdW5jaWwuZ292LnVrL1BvbGljaWVzX0RvY3VtZW50c19hbmRfR3JhbnRfU2NoZW1lXzM4MTg4LmFzcHgiPlBvbGljaWVzJm5ic3A7PC9hPmFuZCA8YSBocmVmPSJodHRwczovL3d3dy5ub3J0aHN0b3dldG93bmNvdW5jaWwuZ292LnVrL0FjY291bnRzXzM4NDI2LmFzcHgiPkFjY291bnRzIDwvYT53ZWIgcGFnZXMuPC9wPjxwPlRoZSBUb3duIENvdW5jaWwgaG9sZHMgbW9udGhseSZuYnNwOzxhIGhyZWY9Imh0dHBzOi8vd3d3Lm5vcnRoc3Rvd2V0b3duY291bmNpbC5nb3YudWsvTWVldGluZ3NfQWdlbmRhc19fYW5kX19NaW51dGVzXzM4MTg2LmFzcHgiPjxzdHJvbmc+RnVsbCBDb3VuY2lsPC9zdHJvbmc+IG1lZXRpbmdzPC9hPiZuYnNwO2FuZCBoYXMgc2V2ZXJhbCA8YSBocmVmPSJodHRwczovL3d3dy5ub3J0aHN0b3dldG93bmNvdW5jaWwuZ292LnVrL0NvbW1pdHRlZXNfNDAzNzguYXNweCI+U3RhbmRpbmcgPHN0cm9uZz5Db21taXR0ZWVzPC9zdHJvbmc+PC9hPjxzdHJvbmc+IDwvc3Ryb25nPnRoYXQgbWVldCByZWd1bGFybHkuIEFsbCBtZWV0aW5ncyBhcmUgYWx3YXlzIG9wZW4gdG8gdGhlIHB1YmxpYy48L3A+PHA+Jm5ic3A7PC9wPjxwPkluIGFkZGl0aW9uIHRvIHRoZSBvZmZpY2lhbCBDb3VuY2lsIG1lZXRpbmdzLCBzZXZlcmFsIDxzdHJvbmc+V29ya2luZyBHcm91cDwvc3Ryb25nPnMgaGF2ZSBiZWVuIGZvcm1lZCB0byByZXNlYXJjaCBhbmQgcHJlcGFyZSBpbmZvcm1hdGlvbiwgdG8gYnJpbmcgdGhpcyBiYWNrIHRvIHRoZSByZWxldmFudCBDb3VuY2lsIG1lZXRpbmcgZm9yIGRlY2lzaW9uLW1ha2luZzsgdGhlIGN1cnJlbnQgV29ya2luZyBHcm91cHMgYXJlOjwvcD48cD4mZ3Q7IFdvcmtpbmcgR3JvdXBzIHJlcG9ydGluZyBiYWNrIHRvIEZ1bGwgQ291bmNpbDo8L3A+PHVsPjxsaT48c3Ryb25nPkFzc2V0IFRyYW5zZmVyIE9wcG9ydHVuaXRpZXMgV29ya2luZyBHcm91cDwvc3Ryb25nPiAtIDUgQ2xscnMuOiBDbGxyIExpdHRsZW1vcmUgKGxlYWQpOyBDbGxyIEJlbmVkaWNpYzsgQ2xsciBCaXJyLVBpeHRvbjsgQ2xsciBEZWxpcDsgQ2xsciBPd2VuLiA8YSBocmVmPSJodHRwczovL3d3dy5ub3J0aHN0b3dldG93bmNvdW5jaWwuZ292LnVrL19Vc2VyRmlsZXMvRmlsZXMvMTAxXzIwMjUtMDclMjAtJTIwRHJhZnQlMjBOZXclMjBUZXJtcyUyMG9mJTIwUmVmZXJlbmNlX0Fzc2V0JTIwVHJhbnNmZXIlMjBXRy5wZGYiPlRlcm1zIG9mIFJlZmVyZW5jZSBmb3IgdGhlIEFzc2V0IFRyYW5zZmVyIFdvcmtpbmcgR3JvdXA8L2E+PC9saT48bGk+PHN0cm9uZz5Db21tdW5pdHkgTG91bmdlIFdvcmtpbmcgR3JvdXA8L3N0cm9uZz46IDMgQ2xscnMuOiBDbGxyIERlbGlwIChjby1sZWFkKTsgQ2xsciBIb2Rnc29uIChjby1sZWFkKTsgQ2xsciBDYXN0ZWxpbm87IHBsdXMgc3VwcG9ydGVkIGJ5IHJlc2lkZW50IFdHIG1lbWJlcnMuIDxhIGhyZWY9Imh0dHBzOi8vd3d3Lm5vcnRoc3Rvd2V0b3duY291bmNpbC5nb3YudWsvX1VzZXJGaWxlcy9GaWxlcy8yMTVfVE9SX0NvbW11bml0eSUyMGxvdW5nZV9GaW5hbCUyMGRyYWZ0XzIwMjRfSmFuXzE5X2ZvciUyMEZDJTIwbWVldGluZy5wZGYiPlRlcm1zIG9mIFJlZmVyZW5jZSBmb3IgdGhlIENvbW11bml0eSBMb3VuZ2UgV29ya2luZyBHcm91cDwvYT4uPC9saT48bGk+PHN0cm9uZz5NYXJrZXQgRGV2ZWxvcG1lbnQgV29ya2luZyBHcm91cCA8L3N0cm9uZz4oSnVuZSAyMDI1OiBpbiBwcm9jZXNzIG9mIGJlaW5nIHJlaW5zdGF0ZWQpOiBDbGxyIEJyb3MgU2FicmlhOyBDbGxyIEJpcnItUGl4dG9uOyBDbGxyIENhdHRhbmVvOyBDbGxyIEhvZGdzb247IHBsdXMgU0NEQyZuYnNwO09mZmljZXIgSy4gU291dGh3b29kIChFY29ub21pYyBEZXZlbG9wbWVudCBhbmQgSW52ZXN0bWVudCBUZWFtKS48L2xpPjwvdWw+PHA+PGJyIC8+PC9wPjxwPk5vcnRoc3Rvd2UgVG93biBDb3VuY2lsIGFsc28gaGFzIGZvcm1hbCByZXByZXNlbnRhdGlvbiBhdCBhIHdpZGUgbnVtYmVyIG9mIDxzdHJvbmc+ZXh0ZXJuYWwgcGFydG5lcnNoaXBzPC9zdHJvbmc+LiBSZXBvcnRzIG9yIG1pbnV0ZXMgZnJvbSB0aG9zZSBwYXJ0bmVyc2hpcHMgLSB3aGVyZSB0aGUgVG93biBDb3VuY2lsIGlzIGFsbG93ZWQgdG8gc2hhcmUgLSBhcmUgYXZhaWxhYmxlIGluIHRoZSA8YSBocmVmPSJodHRwczovL3d3dy5ub3J0aHN0b3dldG93bmNvdW5jaWwuZ292LnVrL01lZXRpbmdzX0FnZW5kYXNfX2FuZF9fTWludXRlc18zODE4Ni5hc3B4Ij5zdXBwb3J0aW5nIGRvY3VtZW50cyB0byBGdWxsIENvdW5jaWwgbWVldGluZ3M8L2E+LiBUaGUgZXh0ZXJuYWwgcGFydG5lcnNoaXBzIHRoZSBUb3duIENvdW5jaWwgc2l0cyBvbiBjdXJyZW50bHkgYXJlOzwvcD48cD4mZ3Q7IDxzdHJvbmc+Tm9ydGhzdG93ZSBEZWxpdmVyeSBHcm91cDwvc3Ryb25nPiAobWVldHMgbW9udGhseTsgbWFuYWdlZCBieSBTb3V0aCBDYW1icy4gREMpIC0gYWxsb2NhdGVkIE5UQyByZXByZXNlbnRhdGl2ZXM6IENsbHIgQmVuZWRpY2ljOyBDbGxyIExpdHRsZW1vcmUuPC9wPjxwPjxzdHJvbmc+Jmd0OyBOb3J0aHN0b3dlIChUb3duIEh1YikgU3RlZXJpbmcgR3JvdXA8L3N0cm9uZz4mbmJzcDsobWVldHMgcXVhcnRlcmx5OyBtYW5hZ2VkIGJ5IFNvdXRoIENhbWJzLiBEQykgLSBOVEMgcmVwcmVzZW50YXRpdmU6IENsbHIgQmVuZWRpY2ljIChUQkMpLjwvcD48cD4mZ3Q7IDxzdHJvbmc+Tm9ydGhzdG93ZSBQaGFzZSAxIE9wZW4gU3BhY2VzIE1haW50ZW5hbmNlIGFuZCBNYW5hZ2VtZW50IFN0ZWVyaW5nIEdyb3VwPC9zdHJvbmc+IChtZWV0cyBtb250aGx5OyBtYW5hZ2VkIGJ5IFNvdXRoIENhbWJzLiBEQyBDb21tdW5pdGllcyBUZWFtKSAtIGFsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmVzOiBDbGxyIEJpcnItUGl4dG9uOyBDbGxyIE93ZW4uPC9wPjxwPiZndDsgPHN0cm9uZz5Ib21lcyBFbmdsYW5kIFF1YXJ0ZXJseSBQYXJpc2gvVG93biBtZWV0aW5nczwvc3Ryb25nPiAobWVldHMgcXVhcnRlcmx5OyBtYW5hZ2VkIGJ5IEhvbWVzIEVuZ2xhbmQpIC0gYWxsb2NhdGVkIE5UQyByZXByZXNlbnRhdGl2ZXM6Jm5ic3A7Q2xsciBCaXJyLVBpeHRvbjsgQ2xsciBIdWdoZXMuPC9wPjxwPiZndDsgPHN0cm9uZz5UaGUmbmJzcDtDYWJpbiBDb21tdW5pdHkgQ2VudHJlIE1hbmFnZW1lbnQgQm9hcmQ8L3N0cm9uZz4gKG1lZXRzIHF1YXJ0ZXJseTsgbWFuYWdlZCBieSBTb3V0aCBDYW1icy4gREMgQ29tbXVuaXRpZXMgVGVhbSkgLSBhbGxvY2F0ZWQgTlRDIHJlcHJlc2VudGF0aXZlczogVG93biBDbGVyazsgKHdpdGggQ2xsciBCZW5lZGljaWMgaW4gcmVzZXJ2ZSkuJm5ic3A7PC9wPiAgPHA+Jmd0OyA8c3Ryb25nPlBoYXNlIDEgU3BvcnRzIFBhdmlsaW9uIE1hbmFnZW1lbnQgQm9hcmQ8L3N0cm9uZz4gKG1lZXRzIGV2ZXJ5IG90aGVyIG1vbnRoOyBtYW5hZ2VkIGJ5IFNvdXRoIENhbWJzLiBEQyBDb21tdW5pdGllcyBUZWFtKSAtJm5ic3A7YWxsb2NhdGVkIE5UQyByZXByZXNlbnRhdGl2ZTogQ2xsci4gQmVuZWRpY2ljLjwvcD4gIDxwPiZndDsgPHN0cm9uZz5Ob3J0aHN0b3dlIFN1cHBvcnQgUGFydG5lcnNoaXA8L3N0cm9uZz4gKG1lZXRzIHF1YXJ0ZXJseTsgbWFuYWdlZCBieSBDYW1icmlkZ2VzaGlyZSBDb3VudHkgQ291bmNpbCkgLSZuYnNwO2FsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmVzOiBDbGxyIEJyb3MgU2FicmlhOyBDbGxyIEhvZGdzb24uPC9wPiAgPHA+Jmd0OyA8c3Ryb25nPk5vcnRoc3Rvd2UgRmFpdGggU3RyYXRlZ3kgR3JvdXAgPC9zdHJvbmc+KG1lZXRzIHF1YXJ0ZXJseTsgbWFuYWdlZCBieSBTb3V0aCBDYW1icy4gREMgQ29tbXVuaXRpZXMgVGVhbSkgLSZuYnNwO2FsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmVzOiBDbGxyIEtpbm5lcmE7IENsbHIgU3VzYXJsYS48L3A+ICA8cD4mZ3Q7IDxzdHJvbmc+Tm9ydGhzdG93ZSBDb21tdW5pdHkgTmV0d29ya2Vyczwvc3Ryb25nPiAobWVldHMgOCB0aW1lcyBwZXIgeWVhcjsgZXZlcnkgbW9udGggZXhjZXB0IHdoZW4gdGhlcmUgaXMgYSBOb3J0aHN0b3dlIENvbW11bml0eSBGb3J1bTsgbWFuYWdlZCBieSBTb3V0aCBDYW1icy4gREMgQ29tbXVuaXRpZXMgVGVhbSkgLSZuYnNwO2FsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmVzOiBubyBDbGxyLiBhbGxvY2F0ZWQ7IHJlZ3VsYXJseSBhdHRlbmRlZCBieSBEZXB1dHkgQ2xlcmsuPC9wPiAgPHA+Jmd0OyA8c3Ryb25nPk5vcnRoc3Rvd2UgJmFtcDsgTG9uZ3N0YW50b24gSGVyaXRhZ2UgU3Rha2Vob2xkZXIgR3JvdXA8L3N0cm9uZz4gKG1lZXRzIHF1YXJ0ZXJseTsgbWFuYWdlZCBieSBDYW1icmlkZ2VzaGlyZSBDb3VudHkgQ291bmNpbCkgLSZuYnNwO2FsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmVzOiBubyBDbGxyLiBhbGxvY2F0ZWQ7IHJlZ3VsYXJseSBhdHRlbmRlZCBieSBUb3duIENsZXJrLjwvcD4gIDxwPiZndDsgPHN0cm9uZz5QbGFzdGljIEZyZWUgTG9uZ3N0YW50b24gYW5kIE5vcnRoc3Rvd2UgU3RlZXJpbmcgR3JvdXA8L3N0cm9uZz4gW3BhcnQgb2YgU3VzdGFpbmFibGUgTm9ydGhzdG93ZV0gKG1lZXRzIG1vbnRobHk7IG1hbmFnZWQgYnkgU3VzdGFpbmFibGUgTm9ydGhzdG93ZSkgLSZuYnNwO2FsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmU6IENsbHIgRGVsaXAuPC9wPiAgPHA+Jmd0OyBOPHN0cm9uZz5vcnRoc3Rvd2UgWW91dGggUGFydG5lcnNoaXA8L3N0cm9uZz4gKG1lZXRzIGV2ZXJ5IG90aGVyIG1vbnRoOyBtYW5hZ2VkIGJ5IENhbWJyaWRnZXNoaXJlIENvdW50eSBDb3VuY2lsIHdpdGggTm9ydGhzdG93ZSBZb3V0aCBIaXZlKSAtJm5ic3A7YWxsb2NhdGVkIE5UQyByZXByZXNlbnRhdGl2ZTogQ2xsciBCcm9zIFNhYnJpYS48L3A+ICA8cD4mZ3Q7IDxzdHJvbmc+U291dGggQ2FtYnMuIERDIFBhcmlzaC9DYWJpbmV0IExpYWlzb24gbWVldGluZzwvc3Ryb25nPiAobWVldHMgcXVhcnRlcmx5OyBtYW5hZ2VkIGJ5IFNvdXRoIENhbWJzLiBEQykgLWFsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmVzOiBDbGxyLiBCZW5lZGljaWMuPC9wPjxwPiZndDsgPHN0cm9uZz5Tb2NpYWwgVmFsdWUgKCZhbXA7IEVuZ2FnZW1lbnQpIFN0ZWVyaW5nIEdyb3VwPC9zdHJvbmc+IChtZWV0cyBxdWFydGVybHk7IG1hbmFnZWQgYnkgSG9tZXMgRW5nbGFuZCkgLSBhbGxvY2F0ZWQgTlRDIHJlcHJlc2VudGF0aXZlOiBDbGxyIEJyb3MgU2FicmlhLjwvcD48cD4mZ3Q7IDxzdHJvbmc+Tm9ydGhzdG93ZSBTcGFjZXMgV29ya2luZyBHcm91cCA8L3N0cm9uZz4obWFuYWdlZCBieSBIb21lcyBFbmdsYW5kIHRocm91Z2ggdGhlaXIgY29uc3VsdGFudHMpIC08c3Ryb25nPiZuYnNwOzwvc3Ryb25nPlRoaXMgZ3JvdXAgZmVlZHMgaW50byB0aGUgU29jaWFsIFZhbHVlIFN0ZWVyaW5nIEdyb3VwIC0gYWxsb2NhdGVkIE5UQyByZXByZXNlbnRhdGl2ZTogQ2xsci4gT3dlbi48L3A+PHA+Jmd0OyA8c3Ryb25nPk5vcnRoc3Rvd2UgVHJhdmVsIFBsYW4gU3RlZXJpbmcgR3JvdXAgPC9zdHJvbmc+KG1lZXRzIHR3aWNlIGEgeWVhciAtIFRCQy4gTWFuYWdlZCBieSBDYW1icmlkZ2VzaGlyZSBDb3VudHkgQ291bmNpbCdzIFNtYXJ0IEpvdXJuZXlzLyZuYnNwOzxzcGFuIGRhdGEtb2xrLWNvcHktc291cmNlPSJNZXNzYWdlQm9keSIgc3R5bGU9ImNvbG9yOiAjMWUyYjRjOyBmb250LXNpemU6IDEycHQ7IGZvbnQtZmFtaWx5OiAmcXVvdDtHaWxyb3kgRXh0cmFCb2xkJnF1b3Q7OyI+U3VzdGFpbmFibGUgVHJhdmVsIFBsYW5uaW5nIE1hbmFnZXIpOjwvc3Bhbj4mbmJzcDthbGxvY2F0ZWQgTlRDIHJlcHJlc2VudGF0aXZlczogQ2xsciBCcm9zIFNhYnJpYTsgQ2xsciBIb2Rnc29uLjwvcD4gIDxwPk5vcnRoc3Rvd2UgVG93biBDb3VuY2lsIGFsc28gaGFzIHJlZ3VsYXIgcmVwcmVzZW50YXRpb24gYXQgdGhlIDxzdHJvbmc+Tm9ydGhzdG93ZSBDb21tdW5pdHkgRm9ydW08L3N0cm9uZz4gKG1lZXRzIHF1YXJ0ZXJseTsgbWFuYWdlZCBieSBTb3V0aCBDYW1icy4gREMpIC0gVG93biBNYXlvciB1c3VhbGx5IGhhcyB0aGVpciBzcGVha2luZyBzbG90LjwvcD48cD5JbiBhZGRpdGlvbiB0byB0aGUgYWJvdmUsIEhvbWVzIEVuZ2xhbmQgaXMgY3VycmVudGx5IHByZXBhcmluZyB0byBzZXQgdXAgdGhlIGZvbGxvd2luZyB0d28gbmV3IHBhcnRuZXJzaGlwcywgbGlua2VkIHRvIE5vcnRoc3Rvd2UgUGhhc2VzIDIsIDNBIGFuZCAzQjogPHN0cm9uZz5QdWJsaWMgQXJ0IE1hbmFnZW1lbnQgR3JvdXA8L3N0cm9uZz4gYW5kIGEgPHN0cm9uZz5TdGV3YXJkc2hpcCBNYW5hZ2VtZW50IEJvZHk8L3N0cm9uZz4sIGJvdGggdG8gYmUgc2V0IHVwIGluIDIwMjUuIE5UQyByZXByZXNlbnRhdGlvbiBhdCB0aGVzZSBuZXcgZ3JvdXBzIGFyZSB0byBiZSBjb25maXJtZWQuPC9wPmQCCA9kFgICAQ8WBA8WDB8FCysEAR8GZx8HBRwvU2l0ZXMvMjgxNC9fTGF5b3V0L1JURS5sZXNzHwgLKwUCHwlnHwoLKwYBZGRkBYk0PHA+U2hvcnRseSBhZnRlciB0aGUgZm9ybWF0aW9uIG9mIHRoZSBwYXJpc2gsIDxzdHJvbmc+PGEgaHJlZj0iL1lvdXJfQ291bmNpbGxvcnNfMzgxODUuYXNweCI+MTUgbWVtYmVyczwvYT48L3N0cm9uZz4gd2VyZSBlbGVjdGVkIHRvIE5vcnRoc3Rvd2UgVG93biBDb3VuY2lsIG9uIHRoZSA2dGggTWF5IDIwMjEuIEVsZWN0aW9ucyB0b29rIHBsYWNlIGFnYWluIGluIE1heSAyMDIyLCBicmluZ2luZyB0aGlzIGluIGxpbmUgd2l0aCB0aGUgNCB5ZWFyIGVsZWN0aW9uIGN5Y2xlIGFjcm9zcyB0aGUgcmVzdCBvZiBTb3V0aCBDYW1icmlkZ2VzaGlyZS48L3A+PHA+WW91IGNhbiBmaW5kIG91dCB3aG8geW91ciBUb3duIENvdW5jaWxsb3JzIGFyZSBvbiB0aGUgIjxhIGhyZWY9Ii9Zb3VyX0NvdW5jaWxsb3JzXzM4MTg1LmFzcHgiPllvdXIgQ291bmNpbGxvcjwvYT5zIiBzZWN0aW9uIG9mIHRoaXMgd2Vic2l0ZS48L3A+PHA+Jm5ic3A7PC9wPjxwPlRvIGZpbmQgb3V0IG1vcmUgaG93IHRoZSBUb3duIENvdW5jaWwgZnVuY3Rpb25zLCBwbGVhc2UgdmlzaXQgb3VyIDxhIGhyZWY9Ii9Qb2xpY2llc19Eb2N1bWVudHNfYW5kX0dyYW50X1NjaGVtZV8zODE4OC5hc3B4Ij5Qb2xpY2llcyZuYnNwOzwvYT5hbmQgPGEgaHJlZj0iL0FjY291bnRzXzM4NDI2LmFzcHgiPkFjY291bnRzIDwvYT53ZWIgcGFnZXMuPC9wPjxwPlRoZSBUb3duIENvdW5jaWwgaG9sZHMgbW9udGhseSZuYnNwOzxhIGhyZWY9Ii9NZWV0aW5nc19BZ2VuZGFzX19hbmRfX01pbnV0ZXNfMzgxODYuYXNweCI+PHN0cm9uZz5GdWxsIENvdW5jaWw8L3N0cm9uZz4gbWVldGluZ3M8L2E+Jm5ic3A7YW5kIGhhcyBzZXZlcmFsIDxhIGhyZWY9Ii9Db21taXR0ZWVzXzQwMzc4LmFzcHgiPlN0YW5kaW5nIDxzdHJvbmc+Q29tbWl0dGVlczwvc3Ryb25nPjwvYT48c3Ryb25nPiA8L3N0cm9uZz50aGF0IG1lZXQgcmVndWxhcmx5LiBBbGwgbWVldGluZ3MgYXJlIGFsd2F5cyBvcGVuIHRvIHRoZSBwdWJsaWMuPC9wPjxwPiZuYnNwOzwvcD48cD5JbiBhZGRpdGlvbiB0byB0aGUgb2ZmaWNpYWwgQ291bmNpbCBtZWV0aW5ncywgc2V2ZXJhbCA8c3Ryb25nPldvcmtpbmcgR3JvdXA8L3N0cm9uZz5zIGhhdmUgYmVlbiBmb3JtZWQgdG8gcmVzZWFyY2ggYW5kIHByZXBhcmUgaW5mb3JtYXRpb24sIHRvIGJyaW5nIHRoaXMgYmFjayB0byB0aGUgcmVsZXZhbnQgQ291bmNpbCBtZWV0aW5nIGZvciBkZWNpc2lvbi1tYWtpbmc7IHRoZSBjdXJyZW50IFdvcmtpbmcgR3JvdXBzIGFyZTo8L3A+PHA+Jmd0OyBXb3JraW5nIEdyb3VwcyByZXBvcnRpbmcgYmFjayB0byBGdWxsIENvdW5jaWw6PC9wPjx1bD48bGk+PHN0cm9uZz5Bc3NldCBUcmFuc2ZlciBPcHBvcnR1bml0aWVzIFdvcmtpbmcgR3JvdXA8L3N0cm9uZz4gLSA1IENsbHJzLjogQ2xsciBMaXR0bGVtb3JlIChsZWFkKTsgQ2xsciBCZW5lZGljaWM7IENsbHIgQmlyci1QaXh0b247IENsbHIgRGVsaXA7IENsbHIgT3dlbi4gPGEgaHJlZj0iL19Vc2VyRmlsZXMvRmlsZXMvMTAxXzIwMjUtMDclMjAtJTIwRHJhZnQlMjBOZXclMjBUZXJtcyUyMG9mJTIwUmVmZXJlbmNlX0Fzc2V0JTIwVHJhbnNmZXIlMjBXRy5wZGYiPlRlcm1zIG9mIFJlZmVyZW5jZSBmb3IgdGhlIEFzc2V0IFRyYW5zZmVyIFdvcmtpbmcgR3JvdXA8L2E+PC9saT48bGk+PHN0cm9uZz5Db21tdW5pdHkgTG91bmdlIFdvcmtpbmcgR3JvdXA8L3N0cm9uZz46IDMgQ2xscnMuOiBDbGxyIERlbGlwIChjby1sZWFkKTsgQ2xsciBIb2Rnc29uIChjby1sZWFkKTsgQ2xsciBDYXN0ZWxpbm87IHBsdXMgc3VwcG9ydGVkIGJ5IHJlc2lkZW50IFdHIG1lbWJlcnMuIDxhIGhyZWY9Ii9fVXNlckZpbGVzL0ZpbGVzLzIxNV9UT1JfQ29tbXVuaXR5JTIwbG91bmdlX0ZpbmFsJTIwZHJhZnRfMjAyNF9KYW5fMTlfZm9yJTIwRkMlMjBtZWV0aW5nLnBkZiI+VGVybXMgb2YgUmVmZXJlbmNlIGZvciB0aGUgQ29tbXVuaXR5IExvdW5nZSBXb3JraW5nIEdyb3VwPC9hPi48L2xpPjxsaT48c3Ryb25nPk1hcmtldCBEZXZlbG9wbWVudCBXb3JraW5nIEdyb3VwIDwvc3Ryb25nPihKdW5lIDIwMjU6IGluIHByb2Nlc3Mgb2YgYmVpbmcgcmVpbnN0YXRlZCk6IENsbHIgQnJvcyBTYWJyaWE7IENsbHIgQmlyci1QaXh0b247IENsbHIgQ2F0dGFuZW87IENsbHIgSG9kZ3NvbjsgcGx1cyBTQ0RDJm5ic3A7T2ZmaWNlciBLLiBTb3V0aHdvb2QgKEVjb25vbWljIERldmVsb3BtZW50IGFuZCBJbnZlc3RtZW50IFRlYW0pLjwvbGk+PC91bD48cD48YnIgLz48L3A+PHA+Tm9ydGhzdG93ZSBUb3duIENvdW5jaWwgYWxzbyBoYXMgZm9ybWFsIHJlcHJlc2VudGF0aW9uIGF0IGEgd2lkZSBudW1iZXIgb2YgPHN0cm9uZz5leHRlcm5hbCBwYXJ0bmVyc2hpcHM8L3N0cm9uZz4uIFJlcG9ydHMgb3IgbWludXRlcyBmcm9tIHRob3NlIHBhcnRuZXJzaGlwcyAtIHdoZXJlIHRoZSBUb3duIENvdW5jaWwgaXMgYWxsb3dlZCB0byBzaGFyZSAtIGFyZSBhdmFpbGFibGUgaW4gdGhlIDxhIGhyZWY9Ii9NZWV0aW5nc19BZ2VuZGFzX19hbmRfX01pbnV0ZXNfMzgxODYuYXNweCI+c3VwcG9ydGluZyBkb2N1bWVudHMgdG8gRnVsbCBDb3VuY2lsIG1lZXRpbmdzPC9hPi4gVGhlIGV4dGVybmFsIHBhcnRuZXJzaGlwcyB0aGUgVG93biBDb3VuY2lsIHNpdHMgb24gY3VycmVudGx5IGFyZTs8L3A+PHA+Jmd0OyA8c3Ryb25nPk5vcnRoc3Rvd2UgRGVsaXZlcnkgR3JvdXA8L3N0cm9uZz4gKG1lZXRzIG1vbnRobHk7IG1hbmFnZWQgYnkgU291dGggQ2FtYnMuIERDKSAtIGFsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmVzOiBDbGxyIEJlbmVkaWNpYzsgQ2xsciBMaXR0bGVtb3JlLjwvcD48cD48c3Ryb25nPiZndDsgTm9ydGhzdG93ZSAoVG93biBIdWIpIFN0ZWVyaW5nIEdyb3VwPC9zdHJvbmc+Jm5ic3A7KG1lZXRzIHF1YXJ0ZXJseTsgbWFuYWdlZCBieSBTb3V0aCBDYW1icy4gREMpIC0gTlRDIHJlcHJlc2VudGF0aXZlOiBDbGxyIEJlbmVkaWNpYyAoVEJDKS48L3A+PHA+Jmd0OyA8c3Ryb25nPk5vcnRoc3Rvd2UgUGhhc2UgMSBPcGVuIFNwYWNlcyBNYWludGVuYW5jZSBhbmQgTWFuYWdlbWVudCBTdGVlcmluZyBHcm91cDwvc3Ryb25nPiAobWVldHMgbW9udGhseTsgbWFuYWdlZCBieSBTb3V0aCBDYW1icy4gREMgQ29tbXVuaXRpZXMgVGVhbSkgLSBhbGxvY2F0ZWQgTlRDIHJlcHJlc2VudGF0aXZlczogQ2xsciBCaXJyLVBpeHRvbjsgQ2xsciBPd2VuLjwvcD48cD4mZ3Q7IDxzdHJvbmc+SG9tZXMgRW5nbGFuZCBRdWFydGVybHkgUGFyaXNoL1Rvd24gbWVldGluZ3M8L3N0cm9uZz4gKG1lZXRzIHF1YXJ0ZXJseTsgbWFuYWdlZCBieSBIb21lcyBFbmdsYW5kKSAtIGFsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmVzOiZuYnNwO0NsbHIgQmlyci1QaXh0b247IENsbHIgSHVnaGVzLjwvcD48cD4mZ3Q7IDxzdHJvbmc+VGhlJm5ic3A7Q2FiaW4gQ29tbXVuaXR5IENlbnRyZSBNYW5hZ2VtZW50IEJvYXJkPC9zdHJvbmc+IChtZWV0cyBxdWFydGVybHk7IG1hbmFnZWQgYnkgU291dGggQ2FtYnMuIERDIENvbW11bml0aWVzIFRlYW0pIC0gYWxsb2NhdGVkIE5UQyByZXByZXNlbnRhdGl2ZXM6IFRvd24gQ2xlcms7ICh3aXRoIENsbHIgQmVuZWRpY2ljIGluIHJlc2VydmUpLiZuYnNwOzwvcD4gIDxwPiZndDsgPHN0cm9uZz5QaGFzZSAxIFNwb3J0cyBQYXZpbGlvbiBNYW5hZ2VtZW50IEJvYXJkPC9zdHJvbmc+IChtZWV0cyBldmVyeSBvdGhlciBtb250aDsgbWFuYWdlZCBieSBTb3V0aCBDYW1icy4gREMgQ29tbXVuaXRpZXMgVGVhbSkgLSZuYnNwO2FsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmU6IENsbHIuIEJlbmVkaWNpYy48L3A+ICA8cD4mZ3Q7IDxzdHJvbmc+Tm9ydGhzdG93ZSBTdXBwb3J0IFBhcnRuZXJzaGlwPC9zdHJvbmc+IChtZWV0cyBxdWFydGVybHk7IG1hbmFnZWQgYnkgQ2FtYnJpZGdlc2hpcmUgQ291bnR5IENvdW5jaWwpIC0mbmJzcDthbGxvY2F0ZWQgTlRDIHJlcHJlc2VudGF0aXZlczogQ2xsciBCcm9zIFNhYnJpYTsgQ2xsciBIb2Rnc29uLjwvcD4gIDxwPiZndDsgPHN0cm9uZz5Ob3J0aHN0b3dlIEZhaXRoIFN0cmF0ZWd5IEdyb3VwIDwvc3Ryb25nPihtZWV0cyBxdWFydGVybHk7IG1hbmFnZWQgYnkgU291dGggQ2FtYnMuIERDIENvbW11bml0aWVzIFRlYW0pIC0mbmJzcDthbGxvY2F0ZWQgTlRDIHJlcHJlc2VudGF0aXZlczogQ2xsciBLaW5uZXJhOyBDbGxyIFN1c2FybGEuPC9wPiAgPHA+Jmd0OyA8c3Ryb25nPk5vcnRoc3Rvd2UgQ29tbXVuaXR5IE5ldHdvcmtlcnM8L3N0cm9uZz4gKG1lZXRzIDggdGltZXMgcGVyIHllYXI7IGV2ZXJ5IG1vbnRoIGV4Y2VwdCB3aGVuIHRoZXJlIGlzIGEgTm9ydGhzdG93ZSBDb21tdW5pdHkgRm9ydW07IG1hbmFnZWQgYnkgU291dGggQ2FtYnMuIERDIENvbW11bml0aWVzIFRlYW0pIC0mbmJzcDthbGxvY2F0ZWQgTlRDIHJlcHJlc2VudGF0aXZlczogbm8gQ2xsci4gYWxsb2NhdGVkOyByZWd1bGFybHkgYXR0ZW5kZWQgYnkgRGVwdXR5IENsZXJrLjwvcD4gIDxwPiZndDsgPHN0cm9uZz5Ob3J0aHN0b3dlICZhbXA7IExvbmdzdGFudG9uIEhlcml0YWdlIFN0YWtlaG9sZGVyIEdyb3VwPC9zdHJvbmc+IChtZWV0cyBxdWFydGVybHk7IG1hbmFnZWQgYnkgQ2FtYnJpZGdlc2hpcmUgQ291bnR5IENvdW5jaWwpIC0mbmJzcDthbGxvY2F0ZWQgTlRDIHJlcHJlc2VudGF0aXZlczogbm8gQ2xsci4gYWxsb2NhdGVkOyByZWd1bGFybHkgYXR0ZW5kZWQgYnkgVG93biBDbGVyay48L3A+ICA8cD4mZ3Q7IDxzdHJvbmc+UGxhc3RpYyBGcmVlIExvbmdzdGFudG9uIGFuZCBOb3J0aHN0b3dlIFN0ZWVyaW5nIEdyb3VwPC9zdHJvbmc+IFtwYXJ0IG9mIFN1c3RhaW5hYmxlIE5vcnRoc3Rvd2VdIChtZWV0cyBtb250aGx5OyBtYW5hZ2VkIGJ5IFN1c3RhaW5hYmxlIE5vcnRoc3Rvd2UpIC0mbmJzcDthbGxvY2F0ZWQgTlRDIHJlcHJlc2VudGF0aXZlOiBDbGxyIERlbGlwLjwvcD4gIDxwPiZndDsgTjxzdHJvbmc+b3J0aHN0b3dlIFlvdXRoIFBhcnRuZXJzaGlwPC9zdHJvbmc+IChtZWV0cyBldmVyeSBvdGhlciBtb250aDsgbWFuYWdlZCBieSBDYW1icmlkZ2VzaGlyZSBDb3VudHkgQ291bmNpbCB3aXRoIE5vcnRoc3Rvd2UgWW91dGggSGl2ZSkgLSZuYnNwO2FsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmU6IENsbHIgQnJvcyBTYWJyaWEuPC9wPiAgPHA+Jmd0OyA8c3Ryb25nPlNvdXRoIENhbWJzLiBEQyBQYXJpc2gvQ2FiaW5ldCBMaWFpc29uIG1lZXRpbmc8L3N0cm9uZz4gKG1lZXRzIHF1YXJ0ZXJseTsgbWFuYWdlZCBieSBTb3V0aCBDYW1icy4gREMpIC1hbGxvY2F0ZWQgTlRDIHJlcHJlc2VudGF0aXZlczogQ2xsci4gQmVuZWRpY2ljLjwvcD48cD4mZ3Q7IDxzdHJvbmc+U29jaWFsIFZhbHVlICgmYW1wOyBFbmdhZ2VtZW50KSBTdGVlcmluZyBHcm91cDwvc3Ryb25nPiAobWVldHMgcXVhcnRlcmx5OyBtYW5hZ2VkIGJ5IEhvbWVzIEVuZ2xhbmQpIC0gYWxsb2NhdGVkIE5UQyByZXByZXNlbnRhdGl2ZTogQ2xsciBCcm9zIFNhYnJpYS48L3A+PHA+Jmd0OyA8c3Ryb25nPk5vcnRoc3Rvd2UgU3BhY2VzIFdvcmtpbmcgR3JvdXAgPC9zdHJvbmc+KG1hbmFnZWQgYnkgSG9tZXMgRW5nbGFuZCB0aHJvdWdoIHRoZWlyIGNvbnN1bHRhbnRzKSAtPHN0cm9uZz4mbmJzcDs8L3N0cm9uZz5UaGlzIGdyb3VwIGZlZWRzIGludG8gdGhlIFNvY2lhbCBWYWx1ZSBTdGVlcmluZyBHcm91cCAtIGFsbG9jYXRlZCBOVEMgcmVwcmVzZW50YXRpdmU6IENsbHIuIE93ZW4uPC9wPjxwPiZndDsgPHN0cm9uZz5Ob3J0aHN0b3dlIFRyYXZlbCBQbGFuIFN0ZWVyaW5nIEdyb3VwIDwvc3Ryb25nPihtZWV0cyB0d2ljZSBhIHllYXIgLSBUQkMuIE1hbmFnZWQgYnkgQ2FtYnJpZGdlc2hpcmUgQ291bnR5IENvdW5jaWwncyBTbWFydCBKb3VybmV5cy8mbmJzcDs8c3BhbiBkYXRhLW9say1jb3B5LXNvdXJjZT0iTWVzc2FnZUJvZHkiIHN0eWxlPSJjb2xvcjogIzFlMmI0YzsgZm9udC1zaXplOiAxMnB0OyBmb250LWZhbWlseTogJnF1b3Q7R2lscm95IEV4dHJhQm9sZCZxdW90OzsiPlN1c3RhaW5hYmxlIFRyYXZlbCBQbGFubmluZyBNYW5hZ2VyKTo8L3NwYW4+Jm5ic3A7YWxsb2NhdGVkIE5UQyByZXByZXNlbnRhdGl2ZXM6IENsbHIgQnJvcyBTYWJyaWE7IENsbHIgSG9kZ3Nvbi48L3A+ICA8cD5Ob3J0aHN0b3dlIFRvd24gQ291bmNpbCBhbHNvIGhhcyByZWd1bGFyIHJlcHJlc2VudGF0aW9uIGF0IHRoZSA8c3Ryb25nPk5vcnRoc3Rvd2UgQ29tbXVuaXR5IEZvcnVtPC9zdHJvbmc+IChtZWV0cyBxdWFydGVybHk7IG1hbmFnZWQgYnkgU291dGggQ2FtYnMuIERDKSAtIFRvd24gTWF5b3IgdXN1YWxseSBoYXMgdGhlaXIgc3BlYWtpbmcgc2xvdC48L3A+PHA+SW4gYWRkaXRpb24gdG8gdGhlIGFib3ZlLCBIb21lcyBFbmdsYW5kIGlzIGN1cnJlbnRseSBwcmVwYXJpbmcgdG8gc2V0IHVwIHRoZSBmb2xsb3dpbmcgdHdvIG5ldyBwYXJ0bmVyc2hpcHMsIGxpbmtlZCB0byBOb3J0aHN0b3dlIFBoYXNlcyAyLCAzQSBhbmQgM0I6IDxzdHJvbmc+UHVibGljIEFydCBNYW5hZ2VtZW50IEdyb3VwPC9zdHJvbmc+IGFuZCBhIDxzdHJvbmc+U3Rld2FyZHNoaXAgTWFuYWdlbWVudCBCb2R5PC9zdHJvbmc+LCBib3RoIHRvIGJlIHNldCB1cCBpbiAyMDI1LiBOVEMgcmVwcmVzZW50YXRpb24gYXQgdGhlc2UgbmV3IGdyb3VwcyBhcmUgdG8gYmUgY29uZmlybWVkLjwvcD5kAgkPZBYEAgEPEGRkFgECAWQCBQ8PFgIfBGhkZAIKD2QWAmYPZBYIAgEPDxYCHwRoZGQCAw8PFgIfBGhkZAIFDw8WAh4NT25DbGllbnRDbGljawVkcmV0dXJuIGNvbmZpcm0oJ0FyZSB5b3UgY2VydGFpbiB5b3Ugd2FudCB0byBkZWxldGUgdGhpcyBUZXh0IHwgMi8zIENvbHVtbiB8IDEvMyBDb2x1bW4gY29tcG9uZW50PycpO2RkAgkPZBYCAgEPEGRkFgBkAgQPZBYCAgMPZBYCAgEPZBYEAgEPEGQPFglmAgECAgIDAgQCBQIGAgcCCBYJEAUHSGVhZGluZwUHSGVhZGluZ2cQBQ1IZWFkaW5nIEltYWdlBQxIZWFkaW5nSW1hZ2VnEAULVGV4dCB8IEZ1bGwFBHBjMTJnEAUeVGV4dCB8IDEvMiBDb2x1bW4gfCAxLzIgQ29sdW1uBQVwYzZfNmcQBR5UZXh0IHwgMi8zIENvbHVtbiB8IDEvMyBDb2x1bW4FBXBjOF80ZxAFGFRleHQgfCAzIENvbHVtbnMgYWxsIDEvMwUHcGM0XzRfNGcQBStUZXh0IHwgMS80IENvbHVtbiB8IDIvNCBDb2x1bW4gfCAxLzQgQ29sdW1uBQdwYzNfNl8zZxAFGFRleHQgfCA0IENvbHVtbnMgYWxsIDEvNAUJcGMzXzNfM18zZxAFGFRleHQgfCA2IENvbHVtbnMgYWxsIDEvNgUFcGMyeDZnFgFmZAIDDw9kDxAWAWYWARYCHg5QYXJhbWV0ZXJWYWx1ZWQWAQIDZGQCDQ9kFggCAQ9kFgICAQ8PFgIfBGdkZAIFDxYCHwAFhQE8cCBzdHlsZT0idGV4dC1hbGlnbjogY2VudGVyOyAiPjxhIHRhcmdldD0iX2JsYW5rIiBocmVmPSIvU2l0ZXMvMjgxNC9fVXNlckZpbGVzL0ZpbGVzL1ByaXZhY3lTdGF0ZW1lbnQucGRmIj5Qcml2YWN5IFN0YXRlbWVudDwvYT48L3A+ZAIHDxYCHwAFF05vcnRoc3Rvd2UgVG93biBDb3VuY2lsZAIJDxYCHwAFxQFBbGwgUmlnaHRzIFJlc2VydmVkLiBEZXNpZ24gYnkgPGEgaHJlZj0naHR0cDovL3d3dy5WaXNpb25JQ1QuY29tLycgdGFyZ2V0PSdfYmxhbmsnIHRpdGxlPSdWaXNpb24gSUNUJz5WaXNpb24gSUNUIEx0ZDwvYT4gLSA8YSBocmVmPScvQWNjZXNzaWJpbGl0eV9TdGF0ZW1lbnRfMzgxNzkuYXNweCc+QWNjZXNzaWJpbGl0eSBTdGF0ZW1lbnQ8L2E+IGRk7etUVoRFIBPOvw5sXcPXtg5WMcnCw55J501U/Diywh4=" />
+
+
+<script src="ScriptResource.axd%3Fd=eTOWUnn8uXvKsurAjSFDvZlRS_ybpEnJusfjMWW8EEem0MCmgor-kNFfBL64payTwSMjrU9pNoIJjVQRvPAg1o5KNbouTP-8V-z2SluW6AKqk6ee9_hhsBouEcYBU25sCuno4AQ2uydoJQxcp9DF_Q2&amp;t=51e37521" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="7C098C80" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAORtL990PGe26JYxi+6LgiteZ5HQN7h6wtcHmrlxB8mhCZJLxFqx/omgZ+cAku59uYpntVoblu/aHCU8lRDK3Xbqh4eLNXo7do+leiBuCs1mQ==" />
+        
+
+
+
+        <div class='no-top-margin site-header'><div>
+
+              <a href='default.aspx.html'><img src="Sites/2814/_Layout/Header.jpg" alt="Header Image for Northstowe Town Council" class="headerImage isNotCustom center-block img-responsive" /></a>
+
+            </div></div>
+
+
+
+
+
+           <nav class="navbar navbar-default">      
+        <div class="container">
+          <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+              <span class="sr-only">Toggle navigation</span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+            </button>
+     
+          </div>
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="nav navbar-nav">
+
+             <li><a href='default.aspx.html'>Home</a></li><li class='dropdown'><a href='Your_Council_38184.aspx.html' class='dropdown-toggle' data-toggle='dropdown' >Your Council<span Class='caret'></span></a><ul class='dropdown-menu' ><li><a href='Your_Council_38184.aspx.html'>Your Council</a></li><li><a href='Council_Pledges_49912.aspx.html'>Council Pledges</a></li><li><a href='Your_Councillors_38185.aspx.html'>Your Councillors</a></li><li class='dropdown-submenu'><a href='Meetings_Agendas__and__Minutes_38186.aspx.html' class='dropdown-toggle navSubTitle'>Meetings, Agendas & Minutes<span Class=''></span></a><ul class='dropdown-menu' ><li><a href='Meetings_Agendas__and__Minutes_38186.aspx.html'>Meetings, Agendas & Minutes</a></li><li class='dropdown-submenu'><a href='Committees_40378.aspx.html' class='dropdown-toggle navSubTitle'>Committees<span Class=''></span></a><ul class='dropdown-menu' ><li><a href='Committees_40378.aspx.html'>Committees</a></li><li><a href='Finance_Governance__and__Planning_Committee_49736.aspx.html'>Finance, Governance & Planning Committee</a></li><li><a href='Personnel_Committee_40381.aspx.html'>Personnel Committee</a></li><li><a href='Planning_40379.aspx.html'>Planning Committee [Archive]</a></li><li><a href='Events__and__Markets_Committee_40382.aspx.html'>Events & Markets Committee [Archive]</a></li><li><a href='Finance__and__Governance_Committee_[Archive]_40380.aspx.html'>Finance & Governance Committee [Archive]</a></li><li><a href='Assets_and_Asset_Transfer_Committee_40383.aspx.html'>Assets and Asset Transfer Committee [Archive]</a></li></ul></li></ul></li><li><a href='Documents_38188.aspx.html'>Policies, Documents and Grant Scheme</a></li><li><a href='Accounts_38426.aspx.html'>Accounts</a></li></ul></li><li class='dropdown'><a href='Community_Info_38182.aspx.html' class='dropdown-toggle' data-toggle='dropdown' >Community Info<span Class='caret'></span></a><ul class='dropdown-menu' ><li><a href='Community_Info_38182.aspx.html'>Community Info</a></li><li><a href='Useful_Links_43025.aspx.html'>Useful Links</a></li><li><a href='FAQs_48795.aspx.html'>FAQs</a></li><li><a href='Community_Grant_Scheme_49171.aspx.html'>Community Grant Scheme</a></li><li><a href='Northstowe_Community_Forum_38722.aspx.html'>Northstowe Community Forum</a></li><li><a href='South_Cambridgeshire_Child_and_Family_Centres_38772.aspx.html'>South Cambridgeshire Child and Family Centres</a></li></ul></li><li><a href='News_38183.aspx.html'>News</a></li><li><a href='Report_it_42970.aspx.html'>Report it</a></li><li><a href='Contact_Us_38180.aspx.html'>Contact Us</a></li><li><a href='Vacancies_48587.aspx.html'>Vacancies</a></li><li><a href='Unity_Centre_52254.aspx.html'>Unity Centre</a></li>
+
+
+
+                
+            </ul>
+
+              
+
+<div class="navbar-form navbar-right" role="search">
+       <div class="form-group">
+          
+        <div class="input-group">
+            <a id="ctl00_ctl00_hypTwitter" href="https://twitter.com/NorthstoweTC" target="_blank"><img src="Sites/2814/_Layout/twitter.png" alt="Twitter" border="0" /></a>
+            <a id="ctl00_ctl00_hypFacebook" href="https://www.facebook.com/NorthstoweTownCouncil" target="_blank"><img src="Sites/2814/_Layout/Facebook.png" alt="Facebook" border="0" /></a>
+             
+            
+         </div>
+
+
+              
+          
+        </div>
+  
+  
+</div>
+
+              </div><!--/.nav-collapse -->
+        </div><!--/.container-fluid -->
+      </nav>
+
+
+
+        <div class="mainContents">
+            
+        
+
+    
+
+
+<div class="section-id38184">
+
+<div class="id103116">
+    <div class="container  compo-html  compo-id103116">
+
+
+
+
+        <div class='row'><div class='compoTitle compo-title'><h2>Your Town Council</h2></div></div>
+<div class="row">
+
+                        <input type="hidden" name="ctl00$cphMain$MultiLayout$ctl00$ctl00$hidC4Id" id="ctl00_cphMain_MultiLayout_ctl00_ctl00_hidC4Id" value="104508" />
+            <input type="hidden" name="ctl00$cphMain$MultiLayout$ctl00$ctl00$hidC8Id" id="ctl00_cphMain_MultiLayout_ctl00_ctl00_hidC8Id" value="104509" />
+            <div class='rteText col-sm-4 cp_cp8_4_8'>
+            
+                
+                <h5>In this section</h5>
+<h6><a href="Your_Councillors_38185.aspx.html">Your Councillors</a></h6>
+<h6><a href="Meetings_Agendas__and__Minutes_38186.aspx.html">Meetings, Agendas &amp; Minutes</a></h6>
+<h6><a href="Accounts_38426.aspx.html">Finance &amp; Accounts</a></h6>
+<h6><a href="Documents_38188.aspx.html">Documents and Grant scheme</a></h6>
+
+                
+                </div>
+
+
+             <div class='rteText col-sm-8 cp_cp8_4_4'>
+
+                <p>Shortly after the formation of the parish, <strong><a href="https://www.northstowetowncouncil.gov.uk/Your_Councillors_38185.aspx">15 members</a></strong> were elected to Northstowe Town Council on the 6th May 2021. Elections took place again in May 2022, bringing this in line with the 4 year election cycle across the rest of South Cambridgeshire.</p><p>You can find out who your Town Councillors are on the "<a href="https://www.northstowetowncouncil.gov.uk/Your_Councillors_38185.aspx">Your Councillor</a>s" section of this website.</p><p>&nbsp;</p><p>To find out more how the Town Council functions, please visit our <a href="https://www.northstowetowncouncil.gov.uk/Policies_Documents_and_Grant_Scheme_38188.aspx">Policies&nbsp;</a>and <a href="https://www.northstowetowncouncil.gov.uk/Accounts_38426.aspx">Accounts </a>web pages.</p><p>The Town Council holds monthly&nbsp;<a href="https://www.northstowetowncouncil.gov.uk/Meetings_Agendas__and__Minutes_38186.aspx"><strong>Full Council</strong> meetings</a>&nbsp;and has several <a href="https://www.northstowetowncouncil.gov.uk/Committees_40378.aspx">Standing <strong>Committees</strong></a><strong> </strong>that meet regularly. All meetings are always open to the public.</p><p>&nbsp;</p><p>In addition to the official Council meetings, several <strong>Working Group</strong>s have been formed to research and prepare information, to bring this back to the relevant Council meeting for decision-making; the current Working Groups are:</p><p>&gt; Working Groups reporting back to Full Council:</p><ul><li><strong>Asset Transfer Opportunities Working Group</strong> - 5 Cllrs.: Cllr Littlemore (lead); Cllr Benedicic; Cllr Birr-Pixton; Cllr Delip; Cllr Owen. <a href="https://www.northstowetowncouncil.gov.uk/_UserFiles/Files/101_2025-07%20-%20Draft%20New%20Terms%20of%20Reference_Asset%20Transfer%20WG.pdf">Terms of Reference for the Asset Transfer Working Group</a></li><li><strong>Community Lounge Working Group</strong>: 3 Cllrs.: Cllr Delip (co-lead); Cllr Hodgson (co-lead); Cllr Castelino; plus supported by resident WG members. <a href="https://www.northstowetowncouncil.gov.uk/_UserFiles/Files/215_TOR_Community%20lounge_Final%20draft_2024_Jan_19_for%20FC%20meeting.pdf">Terms of Reference for the Community Lounge Working Group</a>.</li><li><strong>Market Development Working Group </strong>(June 2025: in process of being reinstated): Cllr Bros Sabria; Cllr Birr-Pixton; Cllr Cattaneo; Cllr Hodgson; plus SCDC&nbsp;Officer K. Southwood (Economic Development and Investment Team).</li></ul><p><br /></p><p>Northstowe Town Council also has formal representation at a wide number of <strong>external partnerships</strong>. Reports or minutes from those partnerships - where the Town Council is allowed to share - are available in the <a href="https://www.northstowetowncouncil.gov.uk/Meetings_Agendas__and__Minutes_38186.aspx">supporting documents to Full Council meetings</a>. The external partnerships the Town Council sits on currently are;</p><p>&gt; <strong>Northstowe Delivery Group</strong> (meets monthly; managed by South Cambs. DC) - allocated NTC representatives: Cllr Benedicic; Cllr Littlemore.</p><p><strong>&gt; Northstowe (Town Hub) Steering Group</strong>&nbsp;(meets quarterly; managed by South Cambs. DC) - NTC representative: Cllr Benedicic (TBC).</p><p>&gt; <strong>Northstowe Phase 1 Open Spaces Maintenance and Management Steering Group</strong> (meets monthly; managed by South Cambs. DC Communities Team) - allocated NTC representatives: Cllr Birr-Pixton; Cllr Owen.</p><p>&gt; <strong>Homes England Quarterly Parish/Town meetings</strong> (meets quarterly; managed by Homes England) - allocated NTC representatives:&nbsp;Cllr Birr-Pixton; Cllr Hughes.</p><p>&gt; <strong>The&nbsp;Cabin Community Centre Management Board</strong> (meets quarterly; managed by South Cambs. DC Communities Team) - allocated NTC representatives: Town Clerk; (with Cllr Benedicic in reserve).&nbsp;</p>  <p>&gt; <strong>Phase 1 Sports Pavilion Management Board</strong> (meets every other month; managed by South Cambs. DC Communities Team) -&nbsp;allocated NTC representative: Cllr. Benedicic.</p>  <p>&gt; <strong>Northstowe Support Partnership</strong> (meets quarterly; managed by Cambridgeshire County Council) -&nbsp;allocated NTC representatives: Cllr Bros Sabria; Cllr Hodgson.</p>  <p>&gt; <strong>Northstowe Faith Strategy Group </strong>(meets quarterly; managed by South Cambs. DC Communities Team) -&nbsp;allocated NTC representatives: Cllr Kinnera; Cllr Susarla.</p>  <p>&gt; <strong>Northstowe Community Networkers</strong> (meets 8 times per year; every month except when there is a Northstowe Community Forum; managed by South Cambs. DC Communities Team) -&nbsp;allocated NTC representatives: no Cllr. allocated; regularly attended by Deputy Clerk.</p>  <p>&gt; <strong>Northstowe &amp; Longstanton Heritage Stakeholder Group</strong> (meets quarterly; managed by Cambridgeshire County Council) -&nbsp;allocated NTC representatives: no Cllr. allocated; regularly attended by Town Clerk.</p>  <p>&gt; <strong>Plastic Free Longstanton and Northstowe Steering Group</strong> [part of Sustainable Northstowe] (meets monthly; managed by Sustainable Northstowe) -&nbsp;allocated NTC representative: Cllr Delip.</p>  <p>&gt; N<strong>orthstowe Youth Partnership</strong> (meets every other month; managed by Cambridgeshire County Council with Northstowe Youth Hive) -&nbsp;allocated NTC representative: Cllr Bros Sabria.</p>  <p>&gt; <strong>South Cambs. DC Parish/Cabinet Liaison meeting</strong> (meets quarterly; managed by South Cambs. DC) -allocated NTC representatives: Cllr. Benedicic.</p><p>&gt; <strong>Social Value (&amp; Engagement) Steering Group</strong> (meets quarterly; managed by Homes England) - allocated NTC representative: Cllr Bros Sabria.</p><p>&gt; <strong>Northstowe Spaces Working Group </strong>(managed by Homes England through their consultants) -<strong>&nbsp;</strong>This group feeds into the Social Value Steering Group - allocated NTC representative: Cllr. Owen.</p><p>&gt; <strong>Northstowe Travel Plan Steering Group </strong>(meets twice a year - TBC. Managed by Cambridgeshire County Council's Smart Journeys/&nbsp;<span data-olk-copy-source="MessageBody" style="color: #1e2b4c; font-size: 12pt; font-family: &quot;Gilroy ExtraBold&quot;;">Sustainable Travel Planning Manager):</span>&nbsp;allocated NTC representatives: Cllr Bros Sabria; Cllr Hodgson.</p>  <p>Northstowe Town Council also has regular representation at the <strong>Northstowe Community Forum</strong> (meets quarterly; managed by South Cambs. DC) - Town Mayor usually has their speaking slot.</p><p>In addition to the above, Homes England is currently preparing to set up the following two new partnerships, linked to Northstowe Phases 2, 3A and 3B: <strong>Public Art Management Group</strong> and a <strong>Stewardship Management Body</strong>, both to be set up in 2025. NTC representation at these new groups are to be confirmed.</p>
+
+                
+                </div>
+
+    </div>
+                    
+
+            </div>
+
+
+
+</div>
+
+
+
+
+<div class="container">
+    <div class="row">
+    
+
+
+
+</div>
+</div>
+
+<div class="container">
+
+
+
+    </div>
+</div>
+
+<div class="container">
+
+
+    
+
+    </div>
+
+
+
+
+            
+<div class="footer">
+    <div class="container compo-footer">
+        <div class="row">
+  <!-- container cols -->
+               
+
+        
+
+                           
+
+        
+         
+        <p style="text-align: center; "><a target="_blank" href="Sites/2814/_UserFiles/Files/PrivacyStatement.pdf">Privacy Statement</a></p>
+  <div class="copyright">Vision Websites - 6-7 - New - &copy; Northstowe Town Council. All Rights Reserved. Design by <a href='http://www.VisionICT.com/' target='_blank' title='Vision ICT'>Vision ICT Ltd</a> - <a href='Accessibility_Statement_38179.aspx.html'>Accessibility Statement</a> . </div>
+</div>
+        </div>
+    </div>
+
+
+
+            </div>
+
+    <!-- Placed at the end of the document so the pages load faster -->
+
+    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+    <script src="_VirDir/BootStrap3-3-5/js/ie10-viewport-bug-workaround.js"></script>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js"></script>
+
+    <!-- Plugin JavaScript -->
+    <script src="_VirDir/BootStrap3-3-5/js/bootstrap-submenu.min.js"></script>
+    <script src="_virDir/Templates/Bootstrap/js/scrollreveal.min.js"></script> 
+    <script src="_virDir/Templates/Bootstrap/js/Carousel.js"></script>
+    <script src="_virDir/Templates/Bootstrap/js/template.js"></script>
+
+    <!-- AniJS Core File -->
+    <script src="_virDir/Templates/Bootstrap/js/anijs-min.js"></script>
+    <script src="_virDir/Templates/Bootstrap/js/anijs-helper-scrollreveal-min.js"></script>
+
+
+    <script>
+    $(document).ready(function(){
+    	$('.dropdown-submenu > a').submenupicker();
+    });
+    </script>
+        
+
+    </form>
+</body>
+</html>
